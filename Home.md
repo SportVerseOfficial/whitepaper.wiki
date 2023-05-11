@@ -11,7 +11,7 @@ Welcome to the whitepaper wiki!
 ![9](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/0a9c3377-d5c2-442c-b9de-d58566f95208)
 ![10](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/10cffb6c-029b-4cf6-bacf-a352a61af701)
 ![11](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/72112e22-05c8-4acc-8810-5111c724ed7a)
-![12](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/1aaae857-c9fa-4c97-bb42-9014a2e15d64)
+![SportVerse Whitepaper page 122222](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/534801cc-8e39-4f02-ac34-991ccdcfafe5)
 ![13](https://github.com/SportVerseOfficial/whitepaper/assets/133285228/0184bba9-4b82-41e9-aa58-fc812ab05324)
 
 
